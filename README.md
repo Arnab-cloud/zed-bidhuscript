@@ -20,8 +20,6 @@ directly by its own [tree-sitter grammar](https://github.com/Arnab-cloud/tree-si
 3. Search for **BidhuScript**
 4. Click **Install**
 
-_(Once this extension has been published — see [Publishing](#publishing) below.)_
-
 ### As a dev extension (local / before publishing)
 
 1. Clone this repository
