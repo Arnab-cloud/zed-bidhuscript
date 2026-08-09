@@ -1,0 +1,11 @@
+id = "bidhuscript"
+name = "BidhuScript"
+version = "0.0.1"
+schema_version = 1
+authors = ["Arnab Santra <arnabsantra248@gmail.com>"]
+description = "Extension for BidhuScript"
+repository = "https://github.com/Arnab-cloud/zed-bidhuscript"
+
+[grammars.bidhuscript]
+repository = "https://github.com/Arnab-cloud/tree-sitter-bidhuscript"
+rev = "main"

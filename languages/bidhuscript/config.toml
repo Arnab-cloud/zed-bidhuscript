@@ -1,0 +1,4 @@
+name = "BidhuScript"
+grammar = "bidhuscript"
+path_suffixes = ["bidhu"]
+line_comments = ["// "]
